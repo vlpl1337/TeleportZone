@@ -1,0 +1,7 @@
+name: TeleportZone
+version: 1.6
+author: DarkPhantom1337
+description: TeleportZones by DarkPhantom1337
+main: me.darkphantom1337.teleportzone.MainClass
+commands:
+  tz:
